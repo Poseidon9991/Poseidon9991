@@ -40,12 +40,13 @@ motto: "Ship fast, break nothing, document everything."
 <p align="center">
   <img src="https://skillicons.dev/icons?i=laravel,rails,vue,nuxt,react,nextjs,astro,nodejs&perline=8" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=go,python,mysql,postgres,mongodb,mariadb,redis,docker&perline=8" />
+  <img src="https://skillicons.dev/icons?i=go,python,mysql,postgres,mongodb,redis,docker&perline=8" />
   <br/>
   <img src="https://skillicons.dev/icons?i=java,gradle,idea,git,github,sqlite,vercel&perline=8" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/Go%20Fiber-00ADD8?logo=go&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white&style=flat-square" />
   <img src="https://img.shields.io/badge/REST%20API-009688?style=flat-square" />
@@ -60,7 +61,7 @@ motto: "Ship fast, break nothing, document everything."
 > Building production-grade applications & services — offline-first SFA platform, reporting APIs, self-hosted 2FA service, and cloud migrations onto DP Cloud.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,laravel,rails,go,mongodb,postgres,mariadb,redis,docker" height="26" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,laravel,rails,go,mongodb,postgres,redis,docker" height="26" />
 </p>
 
 **`02/2025 – 08/2025`** — **Web Developer** @ QL Management Company
@@ -104,12 +105,16 @@ motto: "Ship fast, break nothing, document everything."
   <a href="https://github.com/Poseidon9991/poseidon-lib">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Poseidon9991&repo=poseidon-lib&theme=tokyonight&hide_border=true" alt="Poseidon Lib" />
   </a>
+  <a href="https://github.com/Poseidon9991/zombie_custom_drop">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Poseidon9991&repo=zombie_custom_drop&theme=tokyonight&hide_border=true" alt="Zombie Custom Drop" />
+  </a>
 </p>
 
 | Mod | What it is | Stack |
 |---|---|---|
 | **SEM ClassSystem** | Tactical class system for Simple Enemy Mod — 8 unit classes, faction armor sets, VDF village militia, field tablet & map command | Java 17 · Forge 1.20.1 · GeckoLib · TaCZ |
 | **Poseidon Lib** | Shared utility library for my mods — datapack JSON loaders, reload wiring, entity predicates | Java · Forge + NeoForge (Stonecutter) |
+| **Zombie Custom Drop** | Configurable extra drops for zombie-family mobs — per-entity tables, item NBT, drop chances, Looting scaling | Java · Forge + NeoForge (Stonecutter) |
 
 ---
 
