@@ -15,6 +15,9 @@
   <a href="https://hoengreaksa.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-hoengreaksa.vercel.app-6366f1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a" alt="Portfolio" />
   </a>
+  <a href="https://www.curseforge.com/members/reaksa9991mc/projects">
+    <img src="https://img.shields.io/badge/CurseForge-reaksa9991mc-F16436?style=for-the-badge&logo=curseforge&logoColor=white&labelColor=0f172a" alt="CurseForge" />
+  </a>
   <a href="https://www.linkedin.com/in/hoeng-reaksa-48b5842b3">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a" alt="LinkedIn" />
   </a>
@@ -216,6 +219,7 @@
   <a href="https://www.linkedin.com/in/hoeng-reaksa-48b5842b3"><img src="https://img.shields.io/badge/LinkedIn-Hoeng_Reaksa-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge&labelColor=0f172a" alt="LinkedIn" /></a>
   <a href="https://t.me/ReaksaNamikaze"><img src="https://img.shields.io/badge/Telegram-@ReaksaNamikaze-22d3ee?logo=telegram&logoColor=white&style=for-the-badge&labelColor=0f172a" alt="Telegram" /></a>
   <a href="https://hoengreaksa.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hoengreaksa.vercel.app-8b5cf6?logo=googlechrome&logoColor=white&style=for-the-badge&labelColor=0f172a" alt="Portfolio" /></a>
+  <a href="https://www.curseforge.com/members/reaksa9991mc/projects"><img src="https://img.shields.io/badge/CurseForge-reaksa9991mc-F16436?logo=curseforge&logoColor=white&style=for-the-badge&labelColor=0f172a" alt="CurseForge" /></a>
 </p>
 
 <br/>
