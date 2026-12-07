@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 130" width="1000" height="130" fill="none">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1000" height="130" rx="16" ry="16"/>
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#11132b"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="35%" stop-color="#22d3ee"/>
+      <stop offset="70%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1000" height="130" fill="url(#bgGrad)"/>
+
+    <!-- Animated deep ocean wave layer 1 -->
+    <g>
+      <path d="M 0,72 Q 125,44 250,72 T 500,72 T 750,72 T 1000,72 T 1250,72 T 1500,72 L 1500,130 L 0,130 Z" fill="url(#wave1)"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-500 0" dur="8s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Animated neon wave layer 2 (opposite direction) -->
+    <g>
+      <path d="M -500,86 Q -375,62 -250,86 T 0,86 T 250,86 T 500,86 T 750,86 T 1000,86 L 1000,130 L -500,130 Z" fill="url(#wave2)"/>
+      <path d="M -500,86 Q -375,62 -250,86 T 0,86 T 250,86 T 500,86 T 750,86 T 1000,86" stroke="url(#waveLine)" stroke-width="2" stroke-opacity="0.8" fill="none"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="500 0" dur="10s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Subtle twinkling stars -->
+    <circle cx="110" cy="28" r="1.8" fill="#22d3ee">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="240" cy="42" r="1.4" fill="#a78bfa">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="770" cy="30" r="1.6" fill="#ec4899">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="890" cy="46" r="1.8" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.9s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Footer Quote & Signature -->
+    <text x="500" y="54" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0" letter-spacing="0.4">
+      "Ship fast, break nothing, document everything."
+    </text>
+    <text x="500" y="84" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-size="12.5" fill="#94a3b8" letter-spacing="1.2">
+      POSEIDON9991  ·  HOENG REAKSA  ·  CAMBODIA
+    </text>
+  </g>
+
+  <rect x="1" y="1" width="998" height="128" rx="15" ry="15" stroke="url(#borderGrad)" stroke-width="1.5" fill="none"/>
+</svg>

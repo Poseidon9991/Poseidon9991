@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 18" width="1000" height="18" fill="none">
+  <defs>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="80%" stop-color="#ec4899" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#8b5cf6" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#ec4899" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-200%" width="120%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base subtle track -->
+  <rect x="0" y="8" width="1000" height="2" rx="1" fill="url(#trackGrad)"/>
+
+  <!-- Sweeping neon laser pulse -->
+  <rect x="-260" y="7.5" width="260" height="3" rx="1.5" fill="url(#beamGrad)" filter="url(#glow)">
+    <animate attributeName="x" from="-260" to="1000" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center pulsing diamond node -->
+  <g transform="translate(500 9)" filter="url(#glow)">
+    <polygon points="0,-5 5,0 0,5 -5,0" fill="#22d3ee">
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="2.2s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-2.5 2.5,0 0,2.5 -2.5,0" fill="#ffffff"/>
+  </g>
+</svg>
