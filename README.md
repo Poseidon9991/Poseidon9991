@@ -152,6 +152,20 @@
   <img src="./assets/divider.svg" width="100%" alt="" />
 </p>
 
+<!-- ════════════════════════════ CURSEFORGE ════════════════════════════ -->
+## 🧩 CurseForge Mods & Live Downloads
+
+| Project | Status | Downloads | Latest File | Minecraft / Loader |
+|---|---|---|---|---|
+| [**[TaCZ] Traveler's Backpack Compatibility Addon**](https://www.curseforge.com/minecraft/mc-mods/tacz-travelers-backpack-compatibility-addon) | ![Active](https://img.shields.io/badge/Active-10b981?style=flat-square&labelColor=0f172a) | [![Downloads](https://img.shields.io/curseforge/dt/1770859?style=flat-square&label=Downloads&color=F16436&labelColor=0f172a)](https://www.curseforge.com/minecraft/mc-mods/tacz-travelers-backpack-compatibility-addon) | ![Latest](https://img.shields.io/curseforge/v/1770859?style=flat-square&label=Latest&color=22d3ee&labelColor=0f172a) | `1.20.1` · `Forge` |
+| [**Configurable Zombie Drops**](https://www.curseforge.com/minecraft/mc-mods/zombie-custom-drops) | ![Active](https://img.shields.io/badge/Active-10b981?style=flat-square&labelColor=0f172a) | [![Downloads](https://img.shields.io/curseforge/dt/1747819?style=flat-square&label=Downloads&color=F16436&labelColor=0f172a)](https://www.curseforge.com/minecraft/mc-mods/zombie-custom-drops) | ![Latest](https://img.shields.io/curseforge/v/1747819?style=flat-square&label=Latest&color=22d3ee&labelColor=0f172a) | `1.20.1` · `1.21.1` · `Forge / NeoForge` |
+| [**DirectExperience**](https://www.curseforge.com/minecraft/mc-mods/directexperience) | ![Active](https://img.shields.io/badge/Active-10b981?style=flat-square&labelColor=0f172a) | [![Downloads](https://img.shields.io/curseforge/dt/1848155?style=flat-square&label=Downloads&color=F16436&labelColor=0f172a)](https://www.curseforge.com/minecraft/mc-mods/directexperience) | ![Latest](https://img.shields.io/curseforge/v/1848155?style=flat-square&label=Latest&color=22d3ee&labelColor=0f172a) | `1.18.2 – 1.21.4` · `Forge / NeoForge` |
+| [**[TaCZ] Fracture Point's Backpack Compat**](https://www.curseforge.com/minecraft/mc-mods/tacz-fracture-points-backpack-compatibility-addon) | ![Deprecated](https://img.shields.io/badge/Deprecated_·_EOL-ef4444?style=flat-square&labelColor=0f172a) | [![Downloads](https://img.shields.io/curseforge/dt/1779554?style=flat-square&label=Downloads&color=64748b&labelColor=0f172a)](https://www.curseforge.com/minecraft/mc-mods/tacz-fracture-points-backpack-compatibility-addon) | ![Latest](https://img.shields.io/curseforge/v/1779554?style=flat-square&label=Latest&color=64748b&labelColor=0f172a) | `1.20.1` · `Forge` |
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
+
 <!-- ════════════════════════════ STATS ════════════════════════════ -->
 ## 📊 GitHub Activity & Stats
 
